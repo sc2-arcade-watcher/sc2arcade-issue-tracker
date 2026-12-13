@@ -1,0 +1,49 @@
+# Issue form syntax: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+name: Bug or data problem
+description: Report something broken on sc2arcade.com, in its APIs, or in the data they serve.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Website
+        - sc2arcade.com API
+        - Arcade data (maps, lobbies, profiles, matches)
+        - Ladder data API
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Page URL or API request
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region
+      options:
+        - US
+        - EU
+        - KR
+        - CN
+        - Not region-specific
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: Map, lobby or profile
+      description: A link or ID, if it concerns one.
+  - type: input
+    id: when
+    attributes:
+      label: When it happened (UTC)
+  - type: textarea
+    id: details
+    attributes:
+      label: What you expected and what you got instead
+    validations:
+      required: true

@@ -7,6 +7,7 @@ Public issue tracker for [sc2arcade.com](https://sc2arcade.com) and the services
 - **Website:** map and mod pages, open lobbies and lobby history, match history, player profiles, clubs, stats, accounts and sign-in.
 - **API:** the public API and its [reference](https://sc2arcade.com/info/api), including feedback on its design. API v2 progress and roadmap are tracked in [#23](https://github.com/sc2-arcade-watcher/sc2arcade-issue-tracker/issues/23).
 - **Data:** maps, lobbies, profiles or matches that are missing, stale or wrong, in any region.
+- **Ladder data API:** the [ladder API prototype](https://s2-svc-ladder.wan.talv.space/docs/index.html) hosted for SC2 Pulse, including stale or missing ladder data. It is separate from the sc2arcade.com API.
 
 Feature requests for any of these are welcome.
 

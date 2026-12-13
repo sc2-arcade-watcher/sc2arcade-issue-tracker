@@ -1,0 +1,9 @@
+# Template chooser: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+blank_issues_enabled: true
+contact_links:
+  - name: Discord server
+    url: https://discord.gg/wMzr3RKhpQ
+    about: Quick questions and chat.
+  - name: Other sc2-arcade-watcher projects
+    url: https://github.com/sc2-arcade-watcher
+    about: Tools, documentation and lists have their own issue trackers.
